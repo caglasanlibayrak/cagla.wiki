@@ -1,4 +1,4 @@
-**Introduction**
+**1. Introduction**
 
 In this project, our purpose is to develop a mobile and WEB application in an object oriented programming language to make handicapped people’s life easier. At the end, this application will become a data center and people will be able to list and understand the violation types. This may increase the awareness for the difficulties of handicapped.
 
@@ -38,7 +38,17 @@ Architectural obstacles
 
 **Requirement 2.3.** The citizen shall upload 3 photos of the violation.
 
-**Requirement 2.4.**The citizen shall transfer the violation by submitting to the center.
+**Requirement 2.4.**The user shall detect the address of the violation by using geolocation.
+
+**Requirement 2.5.**The citizen shall transfer the violation by submitting to the center.
+
+**Requirement 2.6.**In order to prevent the same violation entries in the application, violation type and geolocation values shall be controlled. In other words, one violation type and one geolocation value shall correspond to only one entry.
+
+**Requirement 2.7.**One user shall comment, another user’s violation entry via comment button. 
+
+**Requirement 2.8.**Users shall solve the problem and change the status of the violation as “solved”.
+
+**Requirement 2.9.**The user shall share the violation on social platforms.
 
 **Requirement 3.** The user shall update his/her registration information.
 
@@ -46,9 +56,9 @@ The user  shall fill out a form containing the following information.
 * Email*
 * Password*
 
-**Requirement 4.** The central station (WEB application) shall decide whether it is a violation or not. 
+**Requirement 4.** After the users transfer the violation to the system, the system shall evaluate the violation.
 
-**Requirement 4.1.** To decide whether it is a violation or not, violation standards shall be set.
+**Requirement 4.1.** In order to decide whether it is a violation or not, the system shall know the violation standards.
 
 **Requirement 4.1.1.** Standards for the people who can only walk with the help of the other people shall be set.
 
