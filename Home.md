@@ -15,7 +15,9 @@ Buttons: SUBMIT and CANCEL
 Reasonable lengths for all data fields are to be assumed. All data fields are free format. Whatever user is typing is to be accepted. 
 
 **Requirement 2.** A citizen shall send any kind of violation against the handicapped people via taking picture his/her own mobile phone and transmitting it to the central station with this mobile application. 
-Requirement 2.1. The citizen shall choose the violation type from the dropdown box. 
+
+Requirement **2.1.** The citizen shall choose the violation type from the dropdown box. 
+
 Architectural obstacles
 * Parking areas
 * Stations
