@@ -6,6 +6,6 @@ PROJECT PLAN
 
 17-11-2015: Installing required components for coding such as Java, Eclipse, Tomcat and learning how to use them.
 
-07,14,21-12-2015: Coding
+07,14,21-12-2015: Coding.
 
 28-11-2015: Testing of the code and requirements.
