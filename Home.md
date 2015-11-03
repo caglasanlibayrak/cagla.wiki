@@ -7,10 +7,7 @@ In this project, our purpose is to develop a mobile and WEB application in an ob
 * Name*
 * Email*
 * Password*
-* Education Level
-* GSM Phone
-* Address Line 1
-* Address Line 1
+* Geo location
 * Address City
 * I want to receive e-mails with the results of questionnaires I participate (Y/N)
 Buttons: SUBMIT and CANCEL
