@@ -1,4 +1,8 @@
-This is a home page for Software Development Practise SWE 7573.
 
-**Application Name**
+Welcome to my home page. This page is for Software Development Practise SWE 573.
 
+## **Application Name**
+
+### JARABE
+
+Meaning: A spanish word that means syrup.
