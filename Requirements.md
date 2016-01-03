@@ -33,7 +33,6 @@ In sign up page: "Value required!"
 
 **Requirement 2.2.** The citizen shall choose the violation type from the dropdown box. 
 
-Architectural obstacles
 * Pavement ramp
 * Architectural obstacles
 * Parking lot
@@ -47,12 +46,12 @@ Architectural obstacles
 
 Viloation sub types are listed below:
 
-* Ramp Violations:
+**Pavement ramp - sub types**
 * Slope
 * Ramp width
 * Surface coating problem
 
-* Architectural obstacles:
+**Architectural obstacles - sub types**
 * Ground level difference
 * Grid gap
 * Grid gap - wrong orientation
@@ -64,7 +63,7 @@ Viloation sub types are listed below:
 * Unmounted free-standing object-Height
 * Obstacle on pavement
 
-* Parking lot:
+**Parking lot - sub types**
 * Distance to entrance
 * Distance between lots
 * Security zone at the back
@@ -79,23 +78,22 @@ Viloation sub types are listed below:
 * Temples-For employees
 * Temples-For customers
 
-* Bus Stops:
-
-* Inner city, Building Wall on the back;
+**Bus Stops - sub types**
+* 1.Inner city, Building Wall on the back;
 * Bus Stop-RoadToBackofBusStop
 * Bus Stop-BackofBusStopToWall
 * Bus Stop-Wrong sign placement
 * Bus Stop-LeftpanelToSignDistance
 * Bus Stop-NoHalfPanelOnTheRight
 
-* Inner city, Green field on the back;
+* 2.Inner city, Green field on the back;
 * Bus Stop-RoadToFrontofBusStop
 * Bus Stop-FrontofBusStopToGreenField
 * Bus Stop-Wrong sign placement	
-* Bus Stop-LeftpanelToSignDistance	
+* Bus Stop-LeftpanelToSignDistance
 * Bus Stop-NoHalfPanelOnTheRight	
 
-* Out of town;
+* 3.Out of town;
 * No indoor seat	
 * No outdoor seat	
 * No Ramp	
@@ -105,32 +103,33 @@ Viloation sub types are listed below:
 * Distance from start of the bus stop to ramp	
 
 
+**Requirement 2.3.** After the selection of violation type and violation sub type, the user shall enter numerical values (min , max, range ).
 
-
-
-**Requirement 2.2.** In the application, there shall be description text areas. In these text areas, the user shall do followings;
+**Requirement 2.4.** In the application, there shall be description text areas. In these text areas, the user shall do followings;
 * Describe the the violation and the problem specifically.
 * Enter the address of the violation.
 
-**Requirement 2.3.** The citizen shall upload 3 photos of the violation.
+**Requirement 2.5.** The citizen shall upload a photo of the violation.
 
-**Requirement 2.4.**The user shall detect the address of the violation by using geolocation.
+**Requirement 2.6.**The user shall detect the address of the violation by using geolocation.
 
-**Requirement 2.5.**The citizen shall transfer the violation by submitting to the center.
+**Requirement 2.7.**The citizen shall transfer the violation via entering submit button.
 
-**Requirement 2.6.**In order to prevent the same violation entries in the application, violation type and geolocation values shall be controlled. In other words, one violation type and one geolocation value shall correspond to only one entry.
+**Requirement 2.8.**In order to prevent the same violation entries in the application, violation type and geolocation values shall be controlled. In other words, one violation type and one geolocation value shall correspond to only one entry.
 
-**Requirement 2.7.**One user shall comment, another user’s violation entry via comment button. 
+**Requirement 2.9.**Users shall list violations by filtering violation type or status.
 
-**Requirement 2.8.**Users shall solve the problem and change the status of the violation as “solved”.
+**Requirement 2.10.**Users shall list violations that created by themselves.
 
-**Requirement 2.9.**The user shall share the violation on social platforms.
+**Requirement 2.11.**Users shall solve the problem and change the status of the violation as “closed”.
+
+**Requirement 2.12.**Users shall update the violations.
 
 **Requirement 3.** The user shall update his/her registration information.
 
 The user  shall fill out a form containing the following information.
-* Email*
-* Password*
+* Email
+* Password
 
 **Requirement 4.** After the users transfer the violation to the system, the system shall evaluate the violation.
 
@@ -241,4 +240,3 @@ The user  shall fill out a form containing the following information.
 Mimari Erişilebilirlik Klavuzu, Özlem Belir
 
 http://www.ozurlulervakfi.org.tr
-
