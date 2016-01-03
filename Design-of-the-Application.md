@@ -4,7 +4,17 @@
 
 # DATABASE STRUCTURE DESIGN
 
-![](http://i67.tinypic.com/2v9rw3m.png)
+User Table : violation_users
+
+![](http://i68.tinypic.com/2gyattw.png)
+
+Violation Category Table: violation_categories
+
+![](http://i65.tinypic.com/33w5kc0.png)
+
+Violation Table: violation_violation
+
+![](http://i64.tinypic.com/5mfeoy.png)
 
 # SEQUENCE DIAGRAM
 
