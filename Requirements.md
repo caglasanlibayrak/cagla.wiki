@@ -2,34 +2,111 @@
 
 In this project, our purpose is to develop a mobile and WEB application in an object oriented programming language to make handicapped people’s life easier. At the end, this application will become a data center and people will be able to list and understand the violation types. This may increase the awareness for the difficulties of handicapped.
 
-**Requirement 1.** The user shall enter his/her registration information.
-* Last name*
-* Name*
-* Email*
-* Password*
-* Geo location
-* Address City
-* I want to receive e-mails with the results of questionnaires I participate (Y/N)
-Buttons: SUBMIT and CANCEL
+**Requirement 1.** The user shall enter his/her registration information and update his/her profile page.
 
-Reasonable lengths for all data fields are to be assumed. All data fields are free format. Whatever user is typing is to be accepted. 
+**Requirement 1.1.** In sign up page, the user shall enter the following information.
 
-**Requirement 2.** A citizen shall send any kind of violation against the handicapped people via taking picture his/her own mobile phone and transmitting it to the central station with this mobile application. 
+* Last name
+* First Name
+* Email
+* Password
+* Username
 
-Requirement **2.1.** The citizen shall choose the violation type from the dropdown box. 
+**Requirement 1.2.** In login page, the user shall enter the following information.
+
+* Username
+* Password
+
+**Requirement 1.3.** The system shall control validation and verification. If validation or verification is not supported, the system shall give the error messages as following:
+
+In login page : "Check Username/Password!"
+
+In sign up page: "Value required!"
+
+**Requirement 1.4.** The user shall view and update his/her profile page.
+
+**Requirement 1.5.** In profile page, the user shall add his/her photo and enter information about himself/herself.
+
+**Requirement 2.** A citizen shall create and report any kind of violation against the handicapped people.  
+
+**Requirement 2.1.** In the violation page, the user shall enter violation subject.
+
+**Requirement 2.2.** The citizen shall choose the violation type from the dropdown box. 
 
 Architectural obstacles
-* Parking areas
-* Stations
-* City Furniture
-* Accessing to the buildings
-* Elements of buildings
-* Lightening
-* Colors
-* Communication tools
-* Outlets and switches
-* Fire safety
-* Signs
+* Pavement ramp
+* Architectural obstacles
+* Parking lot
+* Bus stop
+* Street furniture
+* Access to buildings
+* Indoor factors
+* Other
+
+**Requirement 2.2.** According to chosen violation type, the user shall select violation sub type.
+
+Viloation sub types are listed below:
+
+* Ramp Violations:
+* Slope
+* Ramp width
+* Surface coating problem
+
+* Architectural obstacles:
+* Ground level difference
+* Grid gap
+* Grid gap - wrong orientation
+* Surface coating problem
+* Raise on the wall-size
+* Raise on the wall-raise
+* Unmounted free-standing object
+* Unmounted free-standing object-Console
+* Unmounted free-standing object-Height
+* Obstacle on pavement
+
+* Parking lot:
+* Distance to entrance
+* Distance between lots
+* Security zone at the back
+* Business center (existing)-For employees
+* Business center (existing)-For customers
+* Business center (new)-For employees
+* Business center (new)-For customers
+* Shopping, entertainment and sport center-For employees
+* Shopping, entertainment and sport center-For employees
+* Rail Station, Metro parking-For employees
+* Rail Station, Metro parking-For customers
+* Temples-For employees
+* Temples-For customers
+
+* Bus Stops:
+
+* Inner city, Building Wall on the back;
+* Bus Stop-RoadToBackofBusStop
+* Bus Stop-BackofBusStopToWall
+* Bus Stop-Wrong sign placement
+* Bus Stop-LeftpanelToSignDistance
+* Bus Stop-NoHalfPanelOnTheRight
+
+* Inner city, Green field on the back;
+* Bus Stop-RoadToFrontofBusStop
+* Bus Stop-FrontofBusStopToGreenField
+* Bus Stop-Wrong sign placement	
+* Bus Stop-LeftpanelToSignDistance	
+* Bus Stop-NoHalfPanelOnTheRight	
+
+* Out of town;
+* No indoor seat	
+* No outdoor seat	
+* No Ramp	
+* No textured-surface on the ramp	
+* Ramp width	
+* Width of walk area in front of the bus stop	
+* Distance from start of the bus stop to ramp	
+
+
+
+
 
 **Requirement 2.2.** In the application, there shall be description text areas. In these text areas, the user shall do followings;
 * Describe the the violation and the problem specifically.
